@@ -11,9 +11,5 @@
  - Ülesanne 8 [x]
  - Ülesanne 9 [x]
  - Ülesanne 10 [x]
- - Ülesanne 11 []
- - Ülesanne 12 []
- - Ülesanne 13 []
- - Ülesanne 14 []
- - Ülesanne 15 []
- 
+ - Ülesanne 11 [x]
+
