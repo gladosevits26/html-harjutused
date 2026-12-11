@@ -11,24 +11,73 @@
 body{
     background-color: #82928c;
 }
+
 /* Kogus */
 
 .container{
     max-width: 800px;
     margin: auto;
+    background-color: #fff;
+
 }
 
 /* Päis */
-.header{
-    background-color: black;
 
+.header{
+    background-color: #353535;
+    color: #fff;
+    line-height: 100px;
+    padding-left: 20px;
     
 }
 
+.nav{
+    background-color: black;
+    display: block;
+    list-style-type: none;
+    height: 60px;
+    line-height: 60px;
+    
+
+}
+
+.nav li{
+    float: left;
+    padding-left: 20px;
+
+}
+.nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav a:hover{
+    text-decoration: none;
+    color: #a3a3a3;
+}
 
 /* Sisu */
 
 .container{
-    background-color: #fff;
+    padding: 20px;
+    line-height: 24px;
 }
+h2, p{
+    margin: 20px;
+}
+
+.content img{
+    width: 100%;
+}
+
+.content ul{
+    margin-left: 20px;
+}
+
+
 /* Jalus */
+.footer{
+    background-color: black;
+    color: #fff;
+    line-height: 100px;
+}
