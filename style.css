@@ -1,0 +1,34 @@
+/* Üldine */
+
+*{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+
+}
+
+body{
+    background-color: #82928c;
+}
+/* Kogus */
+
+.container{
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Päis */
+.header{
+    background-color: black;
+
+    
+}
+
+
+/* Sisu */
+
+.container{
+    background-color: #fff;
+}
+/* Jalus */
